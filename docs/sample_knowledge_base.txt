@@ -1,0 +1,20 @@
+SupportAI Enterprise Product & Support Policy Guide
+
+1. Return & Refund Policy
+- Hardware purchases (CloudSync Pro Hardware Hub, Enterprise Sensor Pack, SmartDock Station Gen 3) may be returned within 30 calendar days of the delivery date for a full refund.
+- Items must be returned in original packaging with all cables and accessories.
+- Defective or dead-on-arrival items qualify for free prepaid return shipping and an immediate replacement unit.
+- Refunds are processed to the original payment method within 5 to 7 business days after inspection.
+
+2. Shipping & Delivery Timelines
+- Standard shipping delivers within 3 to 5 business days across North America.
+- Expedited shipping delivers within 1 to 2 business days.
+- Tracking numbers are generated automatically once an order transitions from "processing" to "shipped".
+
+3. Warranty Coverage
+- All SupportAI hardware carries a 2-year limited manufacturer warranty covering hardware defects and power failures.
+- Firmware updates are provided free of charge via the CloudSync Companion App.
+
+4. Account & Billing Support
+- VAT and enterprise PDF invoices are available on request by opening a billing support ticket with your Order ID and company tax ID.
+- Duplicate authorization holds typically clear within 48 hours; if both charges settle, escalate to a human billing specialist immediately.
